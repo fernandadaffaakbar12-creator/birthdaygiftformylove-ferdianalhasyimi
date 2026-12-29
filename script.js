@@ -227,7 +227,7 @@
         // =============================================
         function triggerConfettiBurst() {
             if (!gameArea) return;
-            const colors = ['#ff1493', '#ff69b4', '#ffb6c1', '#ffd700', '#ffffff', '#ff4081'];
+            const colors = ['#6b3e26', '#a4683e', '#d4a373', '#e9c46a', '#f5ebe0', '#c68b59'];
             const icons = ['🌸', '💐', '✨', '💖', '🎉'];
 
             for (let i = 0; i < 30; i++) {
@@ -536,7 +536,7 @@
         const pinPopupClose = document.getElementById('pin-popup-close');
 
         // DEFAULT PIN (18 Oktober = 1810)
-        const SECRET_PIN = "2012";
+        const SECRET_PIN = "3010";
 
         let pinAttempt = 0;
         let popupTimeout = null;
@@ -1819,10 +1819,10 @@ document.addEventListener('DOMContentLoaded', () => {
             canvas.width = 220;
             canvas.height = Math.round(220 * 16 / 9);
 
-            ctx.fillStyle = '#FFF0F5';
+            ctx.fillStyle = '#e8d5be';
             ctx.fillRect(0, 0, canvas.width, canvas.height);
 
-            // Glitter emas kecil-kecil
+            // Glitter coklat, caramel & emas lembut
             for (let i = 0; i < 300; i++) {
                 ctx.beginPath();
                 ctx.arc(
@@ -1831,15 +1831,15 @@ document.addEventListener('DOMContentLoaded', () => {
                     Math.random() * 1.8 + 0.3,
                     0, Math.PI * 2
                 );
-                const pinkColors = [
-                    'rgba(255, 105, 180, 0.9)',
-                    'rgba(255, 20, 147, 0.85)',
-                    'rgba(255, 182, 193, 0.8)',
-                    'rgba(255, 192, 203, 0.75)',
-                    'rgba(219, 112, 147, 0.7)',
-                    'rgba(199, 21, 133, 0.6)'
+                const brownColors = [
+                    'rgba(92, 53, 30, 0.88)',
+                    'rgba(139, 90, 52, 0.85)',
+                    'rgba(181, 130, 82, 0.82)',
+                    'rgba(212, 163, 115, 0.8)',
+                    'rgba(120, 74, 42, 0.78)',
+                    'rgba(230, 198, 156, 0.75)'
                 ];
-                ctx.fillStyle = pinkColors[Math.floor(Math.random() * pinkColors.length)];
+                ctx.fillStyle = brownColors[Math.floor(Math.random() * brownColors.length)];
                 ctx.fill();
             }
 
@@ -2277,12 +2277,12 @@ function mulaiKembangApiRingan() {
     fwResizeHandler = resizeCanvas;
     window.addEventListener('resize', fwResizeHandler);
 
-    // Palet warna mewah yang kontras di latar pastel senja (Strawberry Ruby, Champagne Gold, Amethyst, Rose)
+    // Palet warna mewah yang serasi dengan latar coklat senja (Champagne Gold, Amber Copper, Latte Bronze, Steel Blue)
     const palettes = [
-        ['#ff1744', '#ff6090', '#ffd54f', '#fff3e0'], // Ruby Strawberry & Champagne Gold
-        ['#ffb300', '#ffd740', '#ff6d00', '#fff8e1'], // 24K Royal Gold
-        ['#d500f9', '#ff4081', '#ff80ab', '#ffe57f'], // Amethyst & Rose Pink
-        ['#00b0ff', '#ff4081', '#ffd740', '#ffffff']  // Sky Sapphire & Strawberry Gold
+        ['#ffd54f', '#ffb300', '#ffe8a3', '#fff8e7'], // 24K Champagne Gold
+        ['#d98b43', '#f4c078', '#ff9f43', '#fff3e0'], // Warm Amber & Copper
+        ['#f5e6d3', '#d4a373', '#c68b59', '#ffffff'], // Ivory Latte & Bronze
+        ['#6ec1e4', '#ffd54f', '#f4c078', '#fff8e7']  // Steel Blue & Gold
     ];
 
     const rockets = [];
@@ -2316,7 +2316,7 @@ function mulaiKembangApiRingan() {
                     alpha: 1,
                     decay: 0.013 + Math.random() * 0.005,
                     radius: isMobile ? 2.2 : 2.5,
-                    color: i % 3 === 0 ? '#ffd54f' : '#ff1744',
+                    color: i % 3 === 0 ? '#ffd54f' : '#e08e45',
                     twinkle: i % 2 === 0
                 });
             }
@@ -2365,7 +2365,7 @@ function mulaiKembangApiRingan() {
             vy: (targetY - startY) / frames,
             targetY,
             styleType: styleType || 'normal',
-            color: '#ffd54f'
+            color: '#f4c078'
         });
 
         ensureLoopRunning();
