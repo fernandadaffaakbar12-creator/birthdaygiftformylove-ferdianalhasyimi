@@ -351,14 +351,14 @@
                 </div>
 
                 <div class="video-cards-grid">
-                    <!-- Video Card 1 -->
-                    <div class="video-card-item">
-                        <div class="video-frame-container">
+                    <!-- Video Card 1 (1920x1080 = 16:9 Landscape, QuickTime .MOV / HEVC) -->
+                    <div class="video-card-item video-card-landscape">
+                        <div class="video-frame-container ratio-landscape">
                             <video id="video-memories-1" class="memory-video" autoplay loop muted playsinline controls
-                                preload="auto">
-                                <source src="video/1.MOV" type="video/mp4">
+                                preload="metadata">
                                 <source src="video/1.MOV" type="video/quicktime">
-                                <source src="video/1.mp4" type="video/mp4">
+                                <source src="video/1.MOV" type='video/mp4; codecs="hvc1"'>
+                                <source src="video/1.MOV">
                                 Browser kamu tidak mendukung pemutar video.
                             </video>
 
@@ -402,14 +402,12 @@
                         </div>
                     </div>
 
-                    <!-- Video Card 2 -->
-                    <div class="video-card-item">
-                        <div class="video-frame-container">
+                    <!-- Video Card 2 (576x1024 = 9:16 Portrait, .MP4 / H.264) -->
+                    <div class="video-card-item video-card-portrait">
+                        <div class="video-frame-container ratio-portrait">
                             <video id="video-memories-2" class="memory-video" autoplay loop muted playsinline controls
                                 preload="auto">
-                                <source src="video/2.MOV" type="video/mp4">
-                                <source src="video/2.MOV" type="video/quicktime">
-                                <source src="video/2.mp4" type="video/mp4">
+                                <source src="video/2.MP4" type="video/mp4">
                                 Browser kamu tidak mendukung pemutar video.
                             </video>
 

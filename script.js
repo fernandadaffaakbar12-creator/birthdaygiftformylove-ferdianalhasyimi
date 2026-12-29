@@ -1279,8 +1279,18 @@ function initVideoMemories() {
     function updateVideoRatio(video) {
         if (video.videoWidth && video.videoHeight) {
             const container = video.closest('.video-frame-container');
+            const card = video.closest('.video-card-item');
+            const isLandscape = video.videoWidth >= video.videoHeight;
+
             if (container) {
                 container.style.aspectRatio = `${video.videoWidth} / ${video.videoHeight}`;
+                container.classList.toggle('ratio-landscape', isLandscape);
+                container.classList.toggle('ratio-portrait', !isLandscape);
+            }
+
+            if (card) {
+                card.classList.toggle('video-card-landscape', isLandscape);
+                card.classList.toggle('video-card-portrait', !isLandscape);
             }
         }
     }
